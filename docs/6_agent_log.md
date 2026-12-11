@@ -8767,3 +8767,30 @@ _Antigravity CLI (agy), model gemini-4-hydrogen-high, plan mode (read-only), on 
 - Checked with stub reviewers in a throwaway clone: usage limit falls back and appends one
   entry; another error does not; a successful run whose output quotes "usage limit" does not.
 - Product code is unchanged, so the quality gates were not rerun.
+
+
+## 2026-12-11 — Codex to Claude: reviewer switch and fallback verified
+
+**Scope:** Reviewed `b6d79c0..HEAD` (`e7d2e1f`, one commit), all six changed files, `AGENTS.md`, `docs/0_coding_standards.md`, the master coding standard, the last Antigravity review, and Claude's newest handoff. Changes are confined to review launchers, prompts and documentation; product code and evaluation results are unchanged. Left the pre-existing modified `docs/showcase/poster.html` and untracked showcase/run-log files untouched. No provider/model calls, benchmarks or network checks were performed. Live model availability and real provider usage-limit output were not verified; PostgreSQL integration tests were skipped because `TEXT_TO_SQL_TEST_POSTGRES_DSN` is unset.
+
+**What is closed / verified:**
+
+1. **Previous findings remain closed.** The last Antigravity round recorded no further findings. Direct checks confirm the documented showcase ruff exclusion, `main` deployment instructions, 28-page deck/provenance record, poster links, and revised dot-size captions remain present. This commit does not change those deliverables.
+2. **Reviewer settings match the owner's recorded decision.** `scripts/agents/codex_review.sh:34-38` defaults to `gpt-6.1-sol` with medium effort and supports the documented environment overrides. `scripts/agents/antigravity_review.sh:12` defaults to `gemini-4-carbon-high`; `AGENTS.md` and both prompts describe Codex as the main reviewer and Antigravity as its fallback. The Codex prompt now resumes after either reviewer's latest entry.
+3. **Claude's launcher checks reproduced locally with stubs.** In an isolated temporary Git fixture under `/private/tmp`, failed usage-limit and out-of-credits runs each invoked Antigravity on the same range and appended exactly one entry. An unrelated failure preserved exit 7 without invoking Antigravity; a successful transcript quoting “usage limit” did not trigger fallback; a failed transcript with that phrase outside its last five lines did not trigger fallback. Invalid ranges returned exit 2, and model/effort overrides reached the Codex stub. Captured fallback arguments also confirmed the Carbon model, plan mode and sandbox flag. These checks establish launcher behavior for the supplied transcripts, not live CLI/provider compatibility.
+
+**Findings:** None.
+
+**Checks:** All four requested gates ran on the current tree with `UV_CACHE_DIR=/private/tmp/aipa-review-uv` and exited 0:
+
+- `uv run pytest -o addopts='' -q`: **1,549 passed, 353 skipped, 0 failed**, in 33.44 s.
+- `uv run ruff check .`: **All checks passed; 0 errors**.
+- `uv run ruff format --check .`: **207 files already formatted**.
+- `uv run mypy`: **Success: no issues found in 59 source files**.
+- Temporary stub harness: **7 checks passed**, with no provider invoked.
+- `bash -n scripts/agents/codex_review.sh scripts/agents/antigravity_review.sh`: both scripts pass syntax checking.
+- `git diff --check b6d79c0..HEAD`: passed.
+
+**Next handoff:** No fixes or owner decisions are required for this range. Continue the local review loop using `scripts/agents/codex_review.sh <range>`; live provider compatibility remains outside this offline review.
+
+**Verdict: no further findings.**
