@@ -1,7 +1,7 @@
 #!/bin/bash
-# One review round by Google Antigravity (agy CLI, Gemini 4 Hydrogen). Replaces Codex as
-# the reviewer in the local review loop (owner's request, 2026-11-25); codex_review.sh is
-# kept for history. Usage: scripts/agents/antigravity_review.sh <git range> [model]
+# One review round by Google Antigravity (agy CLI, Gemini 4 Carbon). The fallback reviewer:
+# codex_review.sh runs it when Codex is out of usage (owner's request, 2026-12-11); it
+# also works on its own. Usage: scripts/agents/antigravity_review.sh <git range> [model]
 #   e.g. scripts/agents/antigravity_review.sh 269ed8f..HEAD
 # agy runs in plan mode inside its sandbox, so it cannot edit the repository. This script,
 # not the agent, appends the review as one "Antigravity to Claude" entry at the end of
@@ -9,7 +9,7 @@
 # AGY_BIN may point at a stub to test the launcher without a model call.
 set -euo pipefail
 RANGE="${1:?usage: antigravity_review.sh <git range> [model]}"
-MODEL="${2:-${AGY_MODEL:-gemini-4-hydrogen-high}}"
+MODEL="${2:-${AGY_MODEL:-gemini-4-carbon-high}}"
 R="$(cd "$(dirname "$0")/../.." && pwd)"
 cd "$R"
 AGY="${AGY_BIN:-$(command -v agy || echo "$HOME/.local/bin/agy")}"

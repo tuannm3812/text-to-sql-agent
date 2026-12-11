@@ -164,6 +164,9 @@ Project-specific rules and deliberate overrides: @docs/0_coding_standards.md
   `scripts/agents/antigravity_review.sh <range>` runs it read-only in plan mode and appends an "Antigravity to
   Claude" entry to `docs/6_agent_log.md`; `codex_review.sh` is kept for history. `docs/showcase/` is excluded from
   ruff, which turns the CI quality job green again.
+- 2026-12-11: Codex (`gpt-6.1-sol`, medium effort) is the main reviewer again: run
+  `scripts/agents/codex_review.sh <range>`. If Codex is out of usage the script falls back to Antigravity
+  (`antigravity_review.sh`, `gemini-4-carbon-high`). This supersedes the reviewer named on 2026-11-25.
 
 ## Open risks
 

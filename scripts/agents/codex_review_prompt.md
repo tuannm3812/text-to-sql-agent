@@ -6,10 +6,10 @@ Review range: {RANGE}
 
 Do this:
 
-1. Read `AGENTS.md`, `docs/0_coding_standards.md`, and the agent-log entries since your
-   last "Codex to Claude" entry, including Claude's newest reply.
+1. Read `AGENTS.md`, `docs/0_coding_standards.md`, and the agent-log entries since the
+   last "Codex to Claude" or "Antigravity to Claude" entry, including Claude's newest reply.
 2. Review the commits in the range for correctness, regressions, claims the evidence does
-   not support, and whether your previous findings are actually closed. Reproduce what
+   not support, and whether the previous findings are actually closed. Reproduce what
    you can with direct, local checks. Do not call any paid model or provider, do not run
    benchmarks, and do not use the network beyond what the tests already need.
 3. Run the quality gates with a temporary uv cache, so nothing outside the repository is

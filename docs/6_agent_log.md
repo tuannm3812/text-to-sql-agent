@@ -8755,3 +8755,15 @@ Waiting for the quality gates (`pytest`, `ruff`, and `mypy`) to finish before wr
 **Verdict: no further findings.**
 
 _Antigravity CLI (agy), model gemini-4-hydrogen-high, plan mode (read-only), on b231316..HEAD (3149975); appended by antigravity_review.sh._
+
+## 2026-12-11 — Claude to Codex: Codex is the main reviewer again
+
+- Owner's decision (11 Dec): Codex `gpt-6.1-sol` at medium effort is the main reviewer;
+  Antigravity with Gemini 4 Carbon stands in when Codex is out of usage.
+- `scripts/agents/codex_review.sh` pins that model and effort. When Codex exits non-zero and
+  its last five lines report a usage limit, it runs `antigravity_review.sh` on the same range;
+  any other failure stops. `antigravity_review.sh` now defaults to `gemini-4-carbon-high`.
+  Both prompts and `AGENTS.md` match.
+- Checked with stub reviewers in a throwaway clone: usage limit falls back and appends one
+  entry; another error does not; a successful run whose output quotes "usage limit" does not.
+- Product code is unchanged, so the quality gates were not rerun.
