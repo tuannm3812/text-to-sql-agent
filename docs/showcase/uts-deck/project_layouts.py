@@ -336,12 +336,12 @@ def aim_page(L, p, slide):
     for i, c in enumerate(slide['promises']):
         x = LEFT + i * (w + gap)
         card(L, p, x, TOP, w, 44)
-        tx = x + 10
+        tx = x + 12   # 12 pt card padding (kit 0.9.0)
         if c.get('icon'):
-            icon(L, p, f"assets/icons/{c['icon']}-ink.png", c['title'], x + 10, TOP + 12, 22)
-            tx = x + 40
-        put(L, p, c['title'], tx, TOP + 9, x + w - 10 - tx, 12, 'ink', True)
-        put(L, p, c['text'], tx, TOP + 26, x + w - 10 - tx, 10)
+            icon(L, p, f"assets/icons/{c['icon']}-ink.png", c['title'], x + 12, TOP + 12, 22)
+            tx = x + 42
+        put(L, p, c['title'], tx, TOP + 9, x + w - 12 - tx, 12, 'ink', True)
+        put(L, p, c['text'], tx, TOP + 26, x + w - 12 - tx, 10)
         if c.get('marker'):
             marks[c['marker']] = (tx + width_of(L, c['title'], 12, True) + 12, TOP + 17)
     mx, my = LEFT, TOP + 66
@@ -354,8 +354,8 @@ def aim_page(L, p, slide):
         p.rect(qx + 1, qy + 1, hw - 2, hh - 2, fills[k])
         if isinstance(q, list):
             q, sub = q
-            put(L, p, sub, qx + 8, qy + 22, hw - 16, 8, 'body')
-        cap(L, p, q, qx + 8, qy + 7, hw - 16, 'ink')
+            put(L, p, sub, qx + 13, qy + 23, hw - 26, 8, 'body')
+        cap(L, p, q, qx + 13, qy + 10, hw - 26, 'ink')
     p.line(mx, my, mx, my + mh, L.t.color('rule'), 1)
     p.line(mx, my + mh, mx + mw, my + mh, L.t.color('rule'), 1)
     put(L, p, slide['x_axis'], mx, my + mh + 6, mw, 8, 'body', True)
@@ -475,10 +475,10 @@ CODE_BG, CODE_INK, CODE_ADD = '#1B2430', '#FFFFFF', '#5EC962'   # added lines in
 def code_panel(L, p, x, y, w, h, title, lines, step=12):
     """A dark code panel: small caps title, then code lines; an added line is bold pale blue."""
     p.rect(x, y, w, h, CODE_BG)
-    paint(L, p, title.upper(), x + 10, y + 8, w - 20, 8, '#FFFFFF', True)
+    paint(L, p, title.upper(), x + 12, y + 8, w - 24, 8, '#FFFFFF', True)
     yy = y + 26
     for text, added in lines:
-        paint(L, p, f'`{text}`', x + 10, yy, w - 20, 8, CODE_ADD if added else CODE_INK, added)
+        paint(L, p, f'`{text}`', x + 12, yy, w - 24, 8, CODE_ADD if added else CODE_INK, added)
         yy += step
     return yy
 
@@ -505,13 +505,13 @@ def demo_page(L, p, slide):
     qy = TOP + ah + 12
     qs = ih - ah - 12
     card(L, p, LEFT, qy, iw, qs, weight=0)
-    L.image(p, slide['qr'], LEFT + 10, qy + 8, qs - 16, qs - 16)
-    tx = LEFT + qs + 2
-    put(L, p, slide['qr_title'], tx, qy + 12, iw - qs - 12, 12, 'ink', True)
-    put(L, p, slide['qr_text'], tx, qy + 30, iw - qs - 12, 8, 'body', href=slide['qr_url'])
+    L.image(p, slide['qr'], LEFT + 12, qy + 8, qs - 16, qs - 16)
+    tx = LEFT + qs + 4
+    put(L, p, slide['qr_title'], tx, qy + 12, iw - qs - 16, 12, 'ink', True)
+    put(L, p, slide['qr_text'], tx, qy + 30, iw - qs - 16, 8, 'body', href=slide['qr_url'])
     cx = LEFT + iw + 14
     code_panel(L, p, cx, TOP, FIG_RIGHT - cx, ih, slide['code_title'], slide['code'])
-    marks[2] = (cx + 10 + width_of(L, slide['code_title'].upper(), 8, True) + 12, TOP + 13.5)
+    marks[2] = (cx + 12 + width_of(L, slide['code_title'].upper(), 8, True) + 12, TOP + 13.5)
     y = TOP + ih + 16
     put(L, p, slide['bars_title'], LEFT, y, FIG_RIGHT - LEFT, 12, 'ink', True)
     y += 22
@@ -548,30 +548,30 @@ def boundary_page(L, p, slide):
     y += 16
     pw = 330
     end = code_panel(L, p, LEFT, y, pw, 152, slide['code_title'], slide['code'], 14)
-    marks[2] = (LEFT + 10 + width_of(L, slide['code_title'].upper(), 8, True) + 12, y + 13.5)
+    marks[2] = (LEFT + 12 + width_of(L, slide['code_title'].upper(), 8, True) + 12, y + 13.5)
     her_tag(L, p, 'Her question', LEFT + pw - 84, y + 6.5)
     lx = LEFT + pw + 14
     lw = FIG_RIGHT - lx
     ly = y
     for title, items, art, colour in slide['lists']:   # rows on the code panel's 12 pt line grid
         card(L, p, lx, ly, lw, 68, weight=0)
-        cap(L, p, title, lx + 10, ly + 8, lw - 20, 'ink')
+        cap(L, p, title, lx + 12, ly + 8, lw - 24, 'ink')
         iy = ly + 26
         for t in items:
-            icon(L, p, f'assets/icons/{art}-{colour}.png', '', lx + 10, iy + 1, 10)
-            put(L, p, t, lx + 24, iy, lw - 34, 8, 'body')
+            icon(L, p, f'assets/icons/{art}-{colour}.png', '', lx + 12, iy + 1, 10)
+            put(L, p, t, lx + 26, iy, lw - 38, 8, 'body')
             iy += 14
         ly += 84
-    marks[4] = (lx + 10 + width_of(L, slide['lists'][1][0].upper(), 8, True) + 12, y + 84 + 13.5)
+    marks[4] = (lx + 12 + width_of(L, slide['lists'][1][0].upper(), 8, True) + 12, y + 84 + 13.5)
     y += 166
     cw = (W - 14) / 2
     for k, (title, text, art) in enumerate(slide['models']):
         x = LEFT + k * (cw + 14)
         card(L, p, x, y, cw, 54)
-        icon(L, p, f'assets/icons/{art}-ink.png', title, x + 10, y + 17, 20)
-        put(L, p, title, x + 38, y + 12, cw - 48, 12, 'ink', True)
-        put(L, p, text, x + 38, y + 30, cw - 48, 10, 'body')
-    marks[3] = (LEFT + cw + 14 + 38 + width_of(L, slide['models'][1][0], 12, True) + 12, y + 20)
+        icon(L, p, f'assets/icons/{art}-ink.png', title, x + 12, y + 17, 20)
+        put(L, p, title, x + 40, y + 12, cw - 52, 12, 'ink', True)
+        put(L, p, text, x + 40, y + 30, cw - 52, 10, 'body')
+    marks[3] = (LEFT + cw + 14 + 40 + width_of(L, slide['models'][1][0], 12, True) + 12, y + 20)
     note(L, p, slide['note'], LEFT, y + 66, W)
     right_column(L, p, slide, marks, halo=True)
 
@@ -749,17 +749,17 @@ def flow_box(L, p, x, y, w, h, st, size=10):
     rule, fill = KIND[st['kind']]
     p.rect(x, y, w, h, fill)
     p.rect(x, y, w, 3, rule)
-    tx = x + 10
+    tx = x + 12   # 12 pt card padding (kit 0.9.0)
     if st.get('n'):
-        p.rect(x + 10, y + 11, 14, 14, L.t.color('ink'))
-        paint(L, p, str(st['n']), x + 10, y + 11.5, 14, 8, '#FFFFFF', True, 'center')
-        tx = x + 30
+        p.rect(x + 12, y + 11, 14, 14, L.t.color('ink'))
+        paint(L, p, str(st['n']), x + 12, y + 11.5, 14, 8, '#FFFFFF', True, 'center')
+        tx = x + 32
     elif st.get('icon'):
-        icon(L, p, f"assets/icons/{st['icon']}-ink.png", st['title'], x + 10, y + 9, 18)
-        tx = x + 34
-    th = put(L, p, st['title'], tx, y + 10, x + w - 10 - tx, 12 if size > 9 else 10, 'ink', True)
-    put(L, p, st['text'], x + 10, y + max(32, 10 + th + 6), w - 20, 8, 'body')
-    lx = x + w - 10
+        icon(L, p, f"assets/icons/{st['icon']}-ink.png", st['title'], x + 12, y + 9, 18)
+        tx = x + 36
+    th = put(L, p, st['title'], tx, y + 10, x + w - 12 - tx, 12 if size > 9 else 10, 'ink', True)
+    put(L, p, st['text'], x + 12, y + max(32, 10 + th + 6), w - 24, 8, 'body')
+    lx = x + w - 12
     for logo in reversed(st.get('logos', [])):
         lx -= 15
         icon(L, p, logo, '', lx, y + h - 19, 12)
@@ -783,8 +783,8 @@ def arch_summary(L, p, slide):
             marks[st['marker']] = (tx + width_of(L, st['title'], 12, True) + 12, y0 + 18)
         if k < 3:
             p.connector(xs[k] + bw + 3, y0 + bh / 2, xs[k + 1] - 3, y0 + bh / 2, color=L.t.color('ink'))
-    her_tag(L, p, 'Her question', xs[0] + 8, y0 + bh - 22)
-    her_tag(L, p, 'Back to her', xs[3] + 8, y0 + bh - 22)
+    her_tag(L, p, 'Her question', xs[0] + 10, y0 + bh - 22)
+    her_tag(L, p, 'Back to her', xs[3] + 10, y0 + bh - 22)
     # one repair try: dashed from Check and run back to Generate, above the row
     ry = y0 - 12
     a, b = xs[2] + bw / 2, xs[1] + bw / 2
@@ -798,9 +798,9 @@ def arch_summary(L, p, slide):
     eh = 44
     p.rect(LEFT, ey, W, eh, KIND['code'][1])
     p.rect(LEFT, ey, 2.5, eh, KIND['code'][0])
-    put(L, p, slide['engine']['title'], LEFT + 10, ey + 8, 200, 12, 'ink', True)
-    put(L, p, slide['engine']['text'], LEFT + 10, ey + 26, 220, 8, 'body')
-    marks[3] = (LEFT + 10 + width_of(L, slide['engine']['title'], 12, True) + 12, ey + 16)
+    put(L, p, slide['engine']['title'], LEFT + 12, ey + 8, 200, 12, 'ink', True)
+    put(L, p, slide['engine']['text'], LEFT + 12, ey + 26, 220, 8, 'body')
+    marks[3] = (LEFT + 12 + width_of(L, slide['engine']['title'], 12, True) + 12, ey + 16)
     ex = LEFT + 250
     for logo, name in slide['engine']['logos']:
         icon(L, p, logo, name, ex, ey + 14, 16)
@@ -811,8 +811,8 @@ def arch_summary(L, p, slide):
         p.connector(xs[k] + bw / 2, y0 + bh + 3, xs[k] + bw / 2, ey - 3, start=True, color=L.t.color('ink'))
     py = END - 30
     card(L, p, LEFT, py, W, 30, weight=0)
-    icon(L, p, 'assets/icons/person-ink.png', 'Person', LEFT + 10, py + 7, 16)
-    put(L, p, slide['person'], LEFT + 34, py + 8, W - 44, 10, 'ink')
+    icon(L, p, 'assets/icons/person-ink.png', 'Person', LEFT + 12, py + 7, 16)
+    put(L, p, slide['person'], LEFT + 36, py + 8, W - 48, 10, 'ink')
     right_column(L, p, slide, marks)
 
 
