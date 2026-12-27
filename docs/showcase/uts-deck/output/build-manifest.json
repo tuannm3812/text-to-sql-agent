@@ -1,39 +1,41 @@
 {
-  "version": "0.6.0",
+  "version": "0.11.0",
   "kit": {
-    "commit": "dc2f12fcef4aa4bc886141e9bb2f1ce53ce57d69",
-    "dirty": true,
+    "commit": "69d6e9fcb4670e7626f0b46096c2362d21a1504a",
+    "dirty": false,
     "files": {
       "uts_kit/__init__.py": "d1b304f2671749ddf6f65333bccf7effb3a367b22fcf9b8cf438cc2511e78403",
       "uts_kit/airflow_story.py": "451a06fb77841d2f28167b8df797030fe9bfba600b9aa75a09be231f803faf53",
       "uts_kit/analysis_story.py": "bba8c725ef61d92f222eeafdd6d5970abc8f5d57f95d3f4a918f696f5e6b18d4",
-      "uts_kit/build.py": "f97a3914dbc12a769fda65d978298587ac4e30830b4c6a99d2fbad92960107b7",
+      "uts_kit/build.py": "ff50cb3f7ad94dc0deaf681349e1b695044ac389a229b35ddcae800d914cfade",
       "uts_kit/ending_story.py": "2e9ce4975bf1868be557bc0e3735e2d6b2239d4e3bdd9e159deac3809b992bdc",
       "uts_kit/engineering_story.py": "ac9c0c169c192d1abb15e026a46ce1c75c0687299a0bef4984d2b7c59c1a5560",
+      "uts_kit/facts.py": "94f33c1c31a834d222664f64096abebfb0c03242caaa15ca5da1583aaddcd2a6",
       "uts_kit/final_pipeline.py": "a7d2e62a40570cee6db1ad414de4139314823640825f72e68e6551afd7fc22ad",
       "uts_kit/handover_story.py": "f3a0e1e2a39e62e137953bcfe00270622b41d5a4e15719eda75fc439fe96d10a",
       "uts_kit/headers.py": "a12bfa2ac8627f74ec500ce50435695383157b36a0a00d50f74acea829c96f69",
-      "uts_kit/layouts.py": "b84f0953242625ece0cd471baba0c2939641c114e5873ea4b818e8dfe53b9153",
-      "uts_kit/legend.py": "af3233e036d451e5385835b9ac492481b17677383a6b0b42543bfd1126bb2eff",
+      "uts_kit/layouts.py": "28904bfb83b5cad021b225e328c5bae2f87f1e817bdd6151ee20a3865ec9236e",
+      "uts_kit/legend.py": "7506b825fc7058beff3491ece6fcefacfa402f32c4b13c5a26fbc0619649eada",
       "uts_kit/mart_story.py": "88b8eae3bc2a081d9cb91e53706b4a32f0d5cfbdc7baff9c1e0cbfdfa275701b",
       "uts_kit/medallion_story.py": "9ed69a9e7c425b85bd3d4f6416de0e9da324b1cfcff305ce5ad966ecd22f9720",
       "uts_kit/palette.py": "f80942a9564596df3aa85d56caa65554b7308ab0a68aae074b35fb2aff550f0d",
-      "uts_kit/project.py": "36f11ce8cbf9619879e94c90afd7d958ecb8e5a74ce07af5798d7fad19360360",
+      "uts_kit/project.py": "4bd20201108cbc0abaa298361e64defc803a9731bc807b41090523425cb231a7",
       "uts_kit/qa.py": "2b458e38fc4bd5e67a8463c6c11bb517b46c4b17ebc0b4f5193d35be5e026da3",
-      "uts_kit/render.py": "b4e15404a626e320ddb5c58705484665ffbb44c4f52da05b774866d6c61b4672",
+      "uts_kit/render.py": "68d17201044c14849cafd48b11a05c5b1bff91c68371086d627358af796ae9d4",
+      "uts_kit/result_scale.py": "a72ad6ee2fceffb6d8d7174da995a25bb501e72e26dbfe234aead1d49f8dcbe8",
       "uts_kit/sql_story.py": "d26add13a8209ff655cc3f7ace5cd74f76db378b4f5a798c2f9320b0a61b6fee",
-      "uts_kit/story_layouts.py": "f2705ec108a0ae22ebb02c8db9b2866ca5a7ad264b60fc1254a06b019cc64ffc",
+      "uts_kit/story_layouts.py": "1f21d854b7b02aae4658ee0d651edf239da4d8d73d5c3a606601035d24669211",
       "uts_kit/summary.py": "85a2efdb9a4cdd624b771c1e9946c75fa05382aa60437ed3e0d78bfd7c3af9c4",
       "uts_kit/supporting_text.py": "eead101f7b48790aacd767223f876abc172a8f5725b5110e1fc3d393fdc3fa98",
-      "uts_kit/synogize_story.py": "96198e5fe5f5b28c35f6bb81999ff06199fb6dbf3d7d3efcf3fbcc8bc1e1c95d",
+      "uts_kit/synogize_story.py": "eae89f229bceb2c408f21be78d84d7099228c13275c82e42832725ea25c49b4e",
       "uts_kit/takeaway.py": "55d49e9c9709819466dfbd6ab4974b523960f19eca47fd8033202e84b483244e",
       "uts_kit/typography.py": "152fb88a8738f0551121f7abb47e83be2ad6c91b6c496abe12ebdf946bdab96f",
       "uts_kit/worked_example.py": "b6c0604e2d504f3f198f74255a25f0f651a38e1e0473a04e480fedee9a163dda"
     }
   },
   "engine": {
-    "commit": "45405fca21faf1b408fa01ceaaa42cf76a629fe1",
-    "dirty": true,
+    "commit": "baebfb1ec3087f75b7f58b8855e72e05d1feee16",
+    "dirty": false,
     "files": {
       "deck_kit/__init__.py": "30d66c386cfab55c6a617a8835b251afed9fbb4c0e4744dd5fd5b61857c3cfc7",
       "deck_kit/__main__.py": "a22eae5afc703f6e9931e93bac0f991ec34e96ebb740df3139921f8d176fd403",
@@ -52,9 +54,9 @@
   "inputs": {
     "brief-content.json": "f859cd277dca02d5c851d72e45deb41e2ba79339da317170254c68e488ce0feb",
     "deck-kit.json": "d62d69af77f4c56d573abdbc345e8c3faf148bf029a35d4d841b73db02ed0ac0",
-    "claims-register.md": "3b82d5bb8930732899a7002e19411d8a38f6456c1c38f7735aa990e260226fa3",
-    "kit-pin.json": "fab1758a95b0a452fc8b028ebeaf27783a75db5e2d2a0b587ca79501de3b43c6",
-    "project_layouts.py": "4801a66350b9eaf12b8b6ec22e9ba6b63a8e2cca73ae943eaca9fc7c9fd92503"
+    "claims-register.md": "841da9d36812ba525d0fccadf11614078fbb70a7652b6645482e60260bf0321f",
+    "kit-pin.json": "7291ba24473cdc01ea3d8fb4ec93f74bb74b0e31b5265f404f9008d7ed16be31",
+    "project_layouts.py": "b67467d83b2b03db11bbbb709aa0d80cbfe06d80a918fc0336c4015d9d4f1c81"
   },
   "assets": {
     "assets/PROVENANCE.md": "5fca3195bdc91ba0f25ad38c2ab9a87f11523d9ed939e66c43699ac33d323f96",
@@ -72,6 +74,7 @@
     "assets/figures/flowchart.png": "29de2d51b20bddf6fdb460611f102795b230fa806483b27e984eba3bcbceb492",
     "assets/figures/persona.png": "4b15270efbbf72af0cb56888e40f4240a4087286394323ee8675f05e9a25c57c",
     "assets/figures/photo-shop-crop.jpg": "ba1f0a3635aac9bd3a48f98e0b30f4d713c200b5fa086487526913641d9f58e0",
+    "assets/figures/photo-shop-wide.jpg": "cb78415fd4dd706c7113a46ded229076f3b624daa6f44be147b0b1c4f377a9ee",
     "assets/figures/photo-shop.jpg": "04c63e6be89951491b254894a06e111122e9810441b4a1368dce5f67661a023d",
     "assets/figures/qr-live-demo.svg": "8401b0db58c108ac45cda7ce8caceb93c75a96b1b8bae990f13429d0ca39edfd",
     "assets/figures/ring-35-2.png": "3c24235d123460a23d8ad26c5ebc9139e331474b168facf80303cfc3fe7908ef",
@@ -308,8 +311,8 @@
     "assets/project/icons/yes.svg": "dbff942ec1c85811264a97caae3f850a35cc004310cc37f7c7e58b6ca734d52d"
   },
   "outputs": {
-    "deck.html": "601150f716468b681c89481b6bf0c3af1a50a9133778d09f431a36759b43fbf5",
-    "deck.pdf": "1aaf6a5790248c0ade2a34b821aefc71304ec8b9697320285be321256f5900e8"
+    "deck.html": "375b7cc802c8078adc196a349ec251cf2989d86d52f47582399ddab467913895",
+    "deck.pdf": "2906f8e6d582e85ccc7fa8120ebe6219bcb7d48b8882254d90529fce4011cc0c"
   },
   "slide_count": 28
 }

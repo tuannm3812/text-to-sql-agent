@@ -45,3 +45,9 @@ See the [agent workflow](https://github.com/tuannm3812/uts-deck-kit/blob/main/AG
 - A1 posters, portrait and landscape, built by poster/make_poster.py --render; output/poster-portrait.pdf and output/poster-landscape.pdf.
 - Poster dot-chart captions reworded from "dot area is" to "bigger dot" wording, because the radius has a 6 pt floor, so area is not proportional (external review, 25 November). Posters re-rendered; the landscape poster reports no automated problems, the portrait poster one spacing warning (18 mm unused at the bottom of the 21 % trap card).
 - Not done in this record: a page-by-page review by eye of the 28-page deck.
+
+## 28 December 2026: kit 0.11.0
+
+The owner asked for the 0.11.0 release to be applied to the decks. `kit-pin.json` records kit 0.11.0 (69d6e9f) and engine baebfb1. No slide changes. `output/deck.pdf` and its small records are replaced. The PDF was the 22 November build, so it now also shows the card padding of 26 December (pages 7, 9, 10 and 11). `output/deck.html` (14 MB) is still the 22 November build.
+
+Checked: built and exported on a copy, every page compared as an image with a 0.10.0 build. `check_deck` reports 0 problems, `check_markers` 0 findings and `audit_layout` 2 findings, the same as on 0.10.0. No line runs through a word. Not checked: browser navigation; no external review. Photos, category colours and the slide structure were not added, because finished charts and stories stay as they are.

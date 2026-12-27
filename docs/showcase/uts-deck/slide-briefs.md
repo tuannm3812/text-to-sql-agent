@@ -578,11 +578,11 @@ Exact face text:
 - The model: behaviour
 - Enforced in code
 - Ask and / prepare
-- A plain question. The app reads / the schema, keeps the top 6 / tables and builds the prompt.
+- A plain question. The app / reads the schema, keeps the / top 6 tables and builds the / prompt.
 - Generate
 - Gemini or Ollama writes one / SQL statement, or declines. It / never sees result rows.
 - Check and run
-- sqlglot allows one read only; the / engine runs it read-only with a / budget and a row cap.
+- sqlglot allows one read only; / the engine runs it read-only / with a budget and a row cap.
 - Answer
 - The answer, table, chart, the / SQL and why those tables, for / the person to inspect.
 - Her question
