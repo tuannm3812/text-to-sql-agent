@@ -51,3 +51,9 @@ See the [agent workflow](https://github.com/tuannm3812/uts-deck-kit/blob/main/AG
 The owner asked for the 0.11.0 release to be applied to the decks. `kit-pin.json` records kit 0.11.0 (69d6e9f) and engine baebfb1. No slide changes. `output/deck.pdf` and its small records are replaced. The PDF was the 22 November build, so it now also shows the card padding of 26 December (pages 7, 9, 10 and 11). `output/deck.html` (14 MB) is still the 22 November build.
 
 Checked: built and exported on a copy, every page compared as an image with a 0.10.0 build. `check_deck` reports 0 problems, `check_markers` 0 findings and `audit_layout` 2 findings, the same as on 0.10.0. No line runs through a word. Not checked: browser navigation; no external review. Photos, category colours and the slide structure were not added, because finished charts and stories stay as they are.
+
+## 30 December 2026: kit 0.12.0
+
+The owner asked for one style for notes, superscripts, links and footers in every deck. `kit-pin.json` records kit 0.12.0 (bfcb2ee) and engine 80208d7, and the brief sets `"reference_style": "linked"`. Page numbers in the text and agenda rows open their page. The footer is now the project name and the author. Slide 7 now shows the note for its ¹ mark, and the "BI dashboards" label sits lower, clear of the heading. Slides 3, 6, 9, 10 and 16 give each mark its own line. `output/deck.pdf` and its small records are rebuilt. `output/deck.html` (14 MB) is still the 22 November build.
+
+Checked: built and exported on a copy, and compared page by page with a build of the old brief. Only pages with links or reset notes change, apart from the footer. `check_deck` reports 0 problems, `check_references` 0 and `check_markers` 0 findings, and `audit_layout` 2 findings (2 before). Not checked: every changed page by eye; no external review.

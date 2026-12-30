@@ -1,4 +1,5 @@
 {
+  "reference_style": "linked",
   "title": "Ask your data. Inspect the answer.",
   "identity": "uts",
   "author": "Manh Tuan (Mike) Nguyen",
@@ -645,7 +646,7 @@
           "op": "add-textbox",
           "slide": "agenda",
           "id": "t3",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -659,7 +660,7 @@
           "op": "style-paragraph",
           "element": "t3",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -866,7 +867,9 @@
           "font_family": "Google Sans",
           "color": "#526174",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-3",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -894,7 +897,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-3",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -927,7 +932,9 @@
           "font_family": "Google Sans",
           "color": "#526174",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-4",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -955,7 +962,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-4",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -988,7 +997,9 @@
           "font_family": "Google Sans",
           "color": "#526174",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-5",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1016,7 +1027,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-5",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1049,7 +1062,9 @@
           "font_family": "Google Sans",
           "color": "#526174",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-6",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1077,7 +1092,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-6",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1110,7 +1127,9 @@
           "font_family": "Google Sans",
           "color": "#526174",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-7",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1138,7 +1157,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-7",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1171,7 +1192,9 @@
           "font_family": "Google Sans",
           "color": "#526174",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-8",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1199,7 +1222,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-8",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1345,7 +1370,9 @@
           "font_family": "Google Sans",
           "color": "#32658A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-9",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1373,7 +1400,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-9",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1406,7 +1435,9 @@
           "font_family": "Google Sans",
           "color": "#32658A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-10",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1434,7 +1465,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-10",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1467,7 +1500,9 @@
           "font_family": "Google Sans",
           "color": "#32658A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-11",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1495,7 +1530,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-11",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1528,7 +1565,9 @@
           "font_family": "Google Sans",
           "color": "#32658A",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-12",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1556,7 +1595,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-12",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1702,7 +1743,9 @@
           "font_family": "Google Sans",
           "color": "#825578",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-13",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1730,7 +1773,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-13",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1763,7 +1808,9 @@
           "font_family": "Google Sans",
           "color": "#825578",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-14",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1791,7 +1838,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-14",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1824,7 +1873,9 @@
           "font_family": "Google Sans",
           "color": "#825578",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-15",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1852,7 +1903,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-15",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1885,7 +1938,9 @@
           "font_family": "Google Sans",
           "color": "#825578",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-16",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -1913,7 +1968,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-16",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2047,7 +2104,9 @@
           "font_family": "Google Sans",
           "color": "#896521",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-18",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2075,7 +2134,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-18",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2108,7 +2169,9 @@
           "font_family": "Google Sans",
           "color": "#896521",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-19",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2136,7 +2199,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-19",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2169,7 +2234,9 @@
           "font_family": "Google Sans",
           "color": "#896521",
           "bold": true,
-          "alignment": "center"
+          "alignment": "center",
+          "href": "#slide-20",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2197,7 +2264,9 @@
           "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false
+          "bold": false,
+          "href": "#slide-20",
+          "plain_link": true
         },
         {
           "op": "style-paragraph",
@@ -2735,7 +2804,7 @@
           "op": "add-textbox",
           "slide": "summary",
           "id": "t19",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -2749,7 +2818,7 @@
           "op": "style-paragraph",
           "element": "t19",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -4308,12 +4377,12 @@
         {
           "op": "add-textbox",
           "slide": "summary",
-          "id": "t121",
-          "text": "Note: \u00b9 This project\u2019s result comparison, not leaderboard scoring; Spider (Yu et al., 2018) and BIRD (Li et al., 2023). \u00b2 1,222 BIRD train questions on 4 databases of 21 to 65\ntables.",
+          "id": "t155",
+          "text": "Note:",
           "x": 36.3,
           "y": 446.8,
-          "width": 620.9,
-          "height": 36.0,
+          "width": 37.4,
+          "height": 25.3,
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#5A6370",
@@ -4321,18 +4390,60 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t121",
+          "element": "t155",
           "start": 0,
-          "end": 183,
+          "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t121",
+          "element": "t155",
           "start": 0,
           "end": 5,
           "bold": true,
           "color": "#1B2430"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "summary",
+          "id": "t156",
+          "text": "\u00b9 This project\u2019s result comparison, not leaderboard scoring; Spider (Yu et al., 2018) and BIRD (Li et al., 2023).",
+          "x": 59.3,
+          "y": 446.8,
+          "width": 597.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t156",
+          "start": 0,
+          "end": 113,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "summary",
+          "id": "t157",
+          "text": "\u00b2 1,222 BIRD train questions on 4 databases of 21 to 65 tables.",
+          "x": 59.3,
+          "y": 457.6,
+          "width": 597.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t157",
+          "start": 0,
+          "end": 63,
+          "line_spacing": 135
         },
         {
           "op": "add-line",
@@ -5274,7 +5385,7 @@
           "op": "add-textbox",
           "slide": "persona",
           "id": "t19",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -5288,7 +5399,7 @@
           "op": "style-paragraph",
           "element": "t19",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -6336,7 +6447,7 @@
           "op": "add-textbox",
           "slide": "hard",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -6350,7 +6461,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -8341,7 +8452,7 @@
           "op": "add-textbox",
           "slide": "tools",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -8355,7 +8466,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -10809,12 +10920,12 @@
         {
           "op": "add-textbox",
           "slide": "tools",
-          "id": "t167",
-          "text": "Note: \u00b9 Setup and upkeep are our reading of each tool\u2019s documentation, read 6 November 2026, not a ranking. \u00b2 AskData, the top BIRD test entry; humans score 92.96 %. \u00b3 Archived on 29 March 2026.",
+          "id": "t172",
+          "text": "Note:",
           "x": 36.3,
           "y": 386.8,
-          "width": 889.9,
-          "height": 25.200000000000003,
+          "width": 37.4,
+          "height": 25.3,
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#5A6370",
@@ -10822,18 +10933,81 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t167",
+          "element": "t172",
           "start": 0,
-          "end": 194,
+          "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t167",
+          "element": "t172",
           "start": 0,
           "end": 5,
           "bold": true,
           "color": "#1B2430"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "tools",
+          "id": "t173",
+          "text": "\u00b9 Setup and upkeep are our reading of each tool\u2019s documentation, read 6 November 2026, not a ranking.",
+          "x": 59.3,
+          "y": 386.8,
+          "width": 866.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t173",
+          "start": 0,
+          "end": 101,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "tools",
+          "id": "t174",
+          "text": "\u00b2 AskData, the top BIRD test entry; humans score 92.96 %.",
+          "x": 59.3,
+          "y": 397.6,
+          "width": 866.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t174",
+          "start": 0,
+          "end": 57,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "tools",
+          "id": "t175",
+          "text": "\u00b3 Archived on 29 March 2026.",
+          "x": 59.3,
+          "y": 408.40000000000003,
+          "width": 866.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t175",
+          "start": 0,
+          "end": 28,
+          "line_spacing": 135
         },
         {
           "op": "add-shape",
@@ -10954,7 +11128,7 @@
         {
           "label": "BI dashboards",
           "x": 0.8,
-          "y": 0.9,
+          "y": 0.87,
           "art": "assets/icons/monitoring-ink.png"
         },
         {
@@ -11087,12 +11261,12 @@
         {
           "number": 2,
           "cx": 162.47333333333333,
-          "cy": 356.72
+          "cy": 349.28
         },
         {
           "number": 3,
           "cx": 179.72333333333336,
-          "cy": 418.15999999999997
+          "cy": 407.84000000000003
         }
       ],
       "ops": [
@@ -11430,7 +11604,7 @@
           "op": "add-textbox",
           "slide": "aim",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -11444,7 +11618,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -11646,7 +11820,7 @@
           "x": 44.5,
           "y": 199.0,
           "width": 301.25,
-          "height": 126.0,
+          "height": 120.0,
           "background_color": "#F6F1E5"
         },
         {
@@ -11706,7 +11880,7 @@
           "x": 347.75,
           "y": 199.0,
           "width": 301.25,
-          "height": 126.0,
+          "height": 120.0,
           "background_color": "#EAF0F6"
         },
         {
@@ -11743,9 +11917,9 @@
           "id": "r37",
           "shape_type": "RECTANGLE",
           "x": 44.5,
-          "y": 327.0,
+          "y": 321.0,
           "width": 301.25,
-          "height": 126.0,
+          "height": 120.0,
           "background_color": "#EDF0F3"
         },
         {
@@ -11754,7 +11928,7 @@
           "id": "t38",
           "text": "QUICK START: PEOPLE CHECK THE MEANING",
           "x": 49.3,
-          "y": 328.8,
+          "y": 322.8,
           "width": 291.65,
           "height": 25.200000000000003,
           "font_size": 8,
@@ -11782,9 +11956,9 @@
           "id": "r39",
           "shape_type": "RECTANGLE",
           "x": 347.75,
-          "y": 327.0,
+          "y": 321.0,
           "width": 301.25,
-          "height": 126.0,
+          "height": 120.0,
           "background_color": "#F4F5F6"
         },
         {
@@ -11793,7 +11967,7 @@
           "id": "t40",
           "text": "Effort spent, but meaning still left to the reader.",
           "x": 352.55,
-          "y": 341.8,
+          "y": 335.8,
           "width": 291.65,
           "height": 25.200000000000003,
           "font_size": 8,
@@ -11814,7 +11988,7 @@
           "id": "t41",
           "text": "SETUP WITHOUT MEANING: TO AVOID",
           "x": 352.55,
-          "y": 328.8,
+          "y": 322.8,
           "width": 291.65,
           "height": 25.200000000000003,
           "font_size": 8,
@@ -11843,7 +12017,7 @@
           "x": 43.5,
           "y": 198.0,
           "width": 0.0,
-          "height": 256.0,
+          "height": 244.0,
           "color": "#89949D",
           "line_weight": 1
         },
@@ -11852,7 +12026,7 @@
           "slide": "aim",
           "id": "l43",
           "x": 43.5,
-          "y": 454.0,
+          "y": 442.0,
           "width": 606.5,
           "height": 0.0,
           "color": "#89949D",
@@ -11864,7 +12038,7 @@
           "id": "t44",
           "text": "Setup before the first useful answer\u00b9 \u2192",
           "x": 36.3,
-          "y": 452.8,
+          "y": 440.8,
           "width": 620.9,
           "height": 25.200000000000003,
           "font_size": 8,
@@ -11890,6 +12064,35 @@
           "op": "add-textbox",
           "slide": "aim",
           "id": "t45",
+          "text": "Note: \u00b9 Product positions follow the Setup column on the previous slide; other placements are our judgement.",
+          "x": 36.3,
+          "y": 452.8,
+          "width": 620.9,
+          "height": 25.200000000000003,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t45",
+          "start": 0,
+          "end": 108,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t45",
+          "start": 0,
+          "end": 5,
+          "bold": true,
+          "color": "#1B2430"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "aim",
+          "id": "t46",
           "text": "\u2191 Business meaning built in",
           "x": 36.3,
           "y": 176.8,
@@ -11902,35 +12105,35 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t45",
+          "element": "t46",
           "start": 0,
           "end": 27,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t45",
+          "element": "t46",
           "start": 0,
           "end": 27,
           "bold": true
         },
         {
           "op": "add-image",
-          "id": "im46",
+          "id": "im47",
           "path": "assets/icons/monitoring-ink.png",
           "alt": "BI dashboards",
           "x": 520.7,
-          "y": 215.6,
+          "y": 221.72,
           "width": 16,
           "height": 16
         },
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t47",
+          "id": "t48",
           "text": "BI dashboards",
           "x": 533.5,
-          "y": 209.4,
+          "y": 215.52,
           "width": 80.48333333333333,
           "height": 27.9,
           "font_size": 10,
@@ -11940,28 +12143,28 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t47",
+          "element": "t48",
           "start": 0,
           "end": 13,
           "line_spacing": 135
         },
         {
           "op": "add-image",
-          "id": "im48",
+          "id": "im49",
           "path": "assets/logos/databricks.png",
           "alt": "Databricks Genie Agents",
           "x": 435.79,
-          "y": 266.8,
+          "y": 263.20000000000005,
           "width": 16,
           "height": 16
         },
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t49",
+          "id": "t50",
           "text": "Databricks Genie Agents",
           "x": 448.59000000000003,
-          "y": 260.6,
+          "y": 257.00000000000006,
           "width": 128.4,
           "height": 27.9,
           "font_size": 10,
@@ -11971,28 +12174,28 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t49",
+          "element": "t50",
           "start": 0,
           "end": 23,
           "line_spacing": 135
         },
         {
           "op": "add-image",
-          "id": "im50",
+          "id": "im51",
           "path": "assets/logos/snowflake.png",
           "alt": "Snowflake Cortex Analyst",
           "x": 369.07500000000005,
-          "y": 241.2,
+          "y": 238.79999999999998,
           "width": 16,
           "height": 16
         },
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t51",
+          "id": "t52",
           "text": "Snowflake Cortex Analyst",
           "x": 381.87500000000006,
-          "y": 235.0,
+          "y": 232.6,
           "width": 131.56666666666666,
           "height": 27.9,
           "font_size": 10,
@@ -12002,28 +12205,28 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t51",
+          "element": "t52",
           "start": 0,
           "end": 24,
           "line_spacing": 135
         },
         {
           "op": "add-image",
-          "id": "im52",
+          "id": "im53",
           "path": "assets/logos/wren.png",
           "alt": "WrenAI",
           "x": 387.27,
-          "y": 292.4,
+          "y": 287.6,
           "width": 16,
           "height": 16
         },
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t53",
+          "id": "t54",
           "text": "WrenAI",
           "x": 400.07,
-          "y": 286.2,
+          "y": 281.40000000000003,
           "width": 49.733333333333334,
           "height": 27.9,
           "font_size": 10,
@@ -12033,28 +12236,28 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t53",
+          "element": "t54",
           "start": 0,
           "end": 6,
           "line_spacing": 135
         },
         {
           "op": "add-image",
-          "id": "im54",
+          "id": "im55",
           "path": "assets/logos/vanna.png",
           "alt": "Vanna",
           "x": 217.45,
-          "y": 369.2,
+          "y": 360.79999999999995,
           "width": 16,
           "height": 16
         },
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t55",
+          "id": "t56",
           "text": "Vanna",
           "x": 230.25,
-          "y": 363.0,
+          "y": 354.59999999999997,
           "width": 44.56666666666667,
           "height": 27.9,
           "font_size": 10,
@@ -12064,28 +12267,28 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t55",
+          "element": "t56",
           "start": 0,
           "end": 5,
           "line_spacing": 135
         },
         {
           "op": "add-image",
-          "id": "im56",
+          "id": "im57",
           "path": "assets/icons/fact_check-teal.png",
           "alt": "This project",
           "x": 71.89,
-          "y": 348.72,
+          "y": 341.28,
           "width": 16,
           "height": 16
         },
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t57",
+          "id": "t58",
           "text": "This project",
           "x": 84.69,
-          "y": 342.52000000000004,
+          "y": 335.08,
           "width": 72.98333333333333,
           "height": 27.9,
           "font_size": 10,
@@ -12095,35 +12298,35 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t57",
+          "element": "t58",
           "start": 0,
           "end": 12,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t57",
+          "element": "t58",
           "start": 0,
           "end": 12,
           "bold": true
         },
         {
           "op": "add-image",
-          "id": "im58",
+          "id": "im59",
           "path": "assets/icons/chat-ink.png",
           "alt": "General chatbot",
           "x": 71.89,
-          "y": 410.15999999999997,
+          "y": 399.84000000000003,
           "width": 16,
           "height": 16
         },
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t59",
+          "id": "t60",
           "text": "General chatbot",
           "x": 84.69,
-          "y": 403.96,
+          "y": 393.64000000000004,
           "width": 90.23333333333335,
           "height": 27.9,
           "font_size": 10,
@@ -12133,7 +12336,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t59",
+          "element": "t60",
           "start": 0,
           "end": 15,
           "line_spacing": 135
@@ -12141,7 +12344,7 @@
         {
           "op": "add-line",
           "slide": "aim",
-          "id": "l60",
+          "id": "l61",
           "x": 658,
           "y": 131,
           "width": 0,
@@ -12152,7 +12355,7 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r61",
+          "id": "r62",
           "shape_type": "RECTANGLE",
           "x": 668,
           "y": 131,
@@ -12163,7 +12366,7 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r62",
+          "id": "r63",
           "shape_type": "RECTANGLE",
           "x": 668,
           "y": 131,
@@ -12174,7 +12377,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t63",
+          "id": "t64",
           "text": "TAKEAWAY",
           "x": 674.8,
           "y": 135.8,
@@ -12187,14 +12390,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t63",
+          "element": "t64",
           "start": 0,
           "end": 8,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t63",
+          "element": "t64",
           "start": 0,
           "end": 8,
           "bold": true
@@ -12202,7 +12405,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t64",
+          "id": "t65",
           "text": "A quick start that people check, not a\ngoverned metrics layer.",
           "x": 674.8,
           "y": 155.8,
@@ -12215,14 +12418,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t64",
+          "element": "t65",
           "start": 0,
           "end": 62,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t64",
+          "element": "t65",
           "start": 19,
           "end": 31,
           "bold": true
@@ -12230,7 +12433,7 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r65",
+          "id": "r66",
           "shape_type": "ELLIPSE",
           "x": 210.1,
           "y": 142.0,
@@ -12241,7 +12444,7 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r66",
+          "id": "r67",
           "shape_type": "ELLIPSE",
           "x": 211.1,
           "y": 143.0,
@@ -12252,7 +12455,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t67",
+          "id": "t68",
           "text": "1",
           "x": 203.9,
           "y": 135.8,
@@ -12268,7 +12471,7 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r68",
+          "id": "r69",
           "shape_type": "ELLIPSE",
           "x": 668,
           "y": 238.64,
@@ -12279,7 +12482,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t69",
+          "id": "t70",
           "text": "1",
           "x": 660.8,
           "y": 231.44,
@@ -12295,7 +12498,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t70",
+          "id": "t71",
           "text": "Who it helps",
           "x": 680.8,
           "y": 229.8,
@@ -12308,14 +12511,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t70",
+          "element": "t71",
           "start": 0,
           "end": 12,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t70",
+          "element": "t71",
           "start": 0,
           "end": 12,
           "bold": true
@@ -12323,7 +12526,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t71",
+          "id": "t72",
           "text": "An analyst who knows the question but not the\nschema, and a reviewer deciding whether to trust\nthe answer.",
           "x": 680.8,
           "y": 250.0,
@@ -12336,7 +12539,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t71",
+          "element": "t72",
           "start": 0,
           "end": 106,
           "line_spacing": 135
@@ -12344,10 +12547,10 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r72",
+          "id": "r73",
           "shape_type": "ELLIPSE",
           "x": 155.47333333333333,
-          "y": 349.72,
+          "y": 342.28,
           "width": 14,
           "height": 14,
           "background_color": "#FFFFFF"
@@ -12355,10 +12558,10 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r73",
+          "id": "r74",
           "shape_type": "ELLIPSE",
           "x": 156.47333333333333,
-          "y": 350.72,
+          "y": 343.28,
           "width": 12,
           "height": 12,
           "background_color": "#B8452E"
@@ -12366,10 +12569,10 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t74",
+          "id": "t75",
           "text": "2",
           "x": 149.27333333333334,
-          "y": 343.52000000000004,
+          "y": 336.08,
           "width": 26.4,
           "height": 26.4,
           "font_size": 8,
@@ -12382,7 +12585,7 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r75",
+          "id": "r76",
           "shape_type": "ELLIPSE",
           "x": 668,
           "y": 312.34,
@@ -12393,7 +12596,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t76",
+          "id": "t77",
           "text": "2",
           "x": 660.8,
           "y": 305.14,
@@ -12409,7 +12612,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t77",
+          "id": "t78",
           "text": "What we chose",
           "x": 680.8,
           "y": 302.5,
@@ -12422,14 +12625,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t77",
+          "element": "t78",
           "start": 0,
           "end": 13,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t77",
+          "element": "t78",
           "start": 0,
           "end": 13,
           "bold": true
@@ -12437,7 +12640,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t78",
+          "id": "t79",
           "text": "A quick start that uses the real schema and\nbounded hints. Query-result rows are never sent to\nthe model.",
           "x": 680.8,
           "y": 322.7,
@@ -12450,7 +12653,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t78",
+          "element": "t79",
           "start": 0,
           "end": 105,
           "line_spacing": 135
@@ -12458,10 +12661,10 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r79",
+          "id": "r80",
           "shape_type": "ELLIPSE",
           "x": 172.72333333333336,
-          "y": 411.15999999999997,
+          "y": 400.84000000000003,
           "width": 14,
           "height": 14,
           "background_color": "#FFFFFF"
@@ -12469,10 +12672,10 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r80",
+          "id": "r81",
           "shape_type": "ELLIPSE",
           "x": 173.72333333333336,
-          "y": 412.15999999999997,
+          "y": 401.84000000000003,
           "width": 12,
           "height": 12,
           "background_color": "#B8452E"
@@ -12480,10 +12683,10 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t81",
+          "id": "t82",
           "text": "3",
           "x": 166.52333333333337,
-          "y": 404.96,
+          "y": 394.64000000000004,
           "width": 26.4,
           "height": 26.4,
           "font_size": 8,
@@ -12496,7 +12699,7 @@
         {
           "op": "add-shape",
           "slide": "aim",
-          "id": "r82",
+          "id": "r83",
           "shape_type": "ELLIPSE",
           "x": 668,
           "y": 384.03999999999996,
@@ -12507,7 +12710,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t83",
+          "id": "t84",
           "text": "3",
           "x": 660.8,
           "y": 376.84,
@@ -12523,7 +12726,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t84",
+          "id": "t85",
           "text": "What we gave up",
           "x": 680.8,
           "y": 375.2,
@@ -12536,14 +12739,14 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t84",
+          "element": "t85",
           "start": 0,
           "end": 15,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t84",
+          "element": "t85",
           "start": 0,
           "end": 15,
           "bold": true
@@ -12551,7 +12754,7 @@
         {
           "op": "add-textbox",
           "slide": "aim",
-          "id": "t85",
+          "id": "t86",
           "text": "No governed metric definitions, so a word like\nrevenue stays ambiguous until a person checks it. If\nmetrics must match across teams, choose a\ncurated tool.",
           "x": 680.8,
           "y": 395.4,
@@ -12564,7 +12767,7 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t85",
+          "element": "t86",
           "start": 0,
           "end": 155,
           "line_spacing": 135
@@ -13018,7 +13221,7 @@
           "op": "add-textbox",
           "slide": "serves",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -13032,7 +13235,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -14501,7 +14704,7 @@
           "op": "add-textbox",
           "slide": "demo",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -14515,7 +14718,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -15233,12 +15436,12 @@
         {
           "op": "add-textbox",
           "slide": "demo",
-          "id": "t55",
-          "text": "Note: \u00b9 Electronics revenue, recomputed on data/retail_analytics.db; this illustrates inspection, not a benchmark failure. \u00b2 Lines marked + are added by the benchmark\u2019s\ncompleted-revenue question.",
+          "id": "t85",
+          "text": "Note:",
           "x": 36.3,
           "y": 444.8,
-          "width": 620.9,
-          "height": 36.0,
+          "width": 37.4,
+          "height": 25.3,
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#5A6370",
@@ -15246,18 +15449,60 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t55",
+          "element": "t85",
           "start": 0,
-          "end": 196,
+          "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t55",
+          "element": "t85",
           "start": 0,
           "end": 5,
           "bold": true,
           "color": "#1B2430"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "demo",
+          "id": "t86",
+          "text": "\u00b9 Electronics revenue, recomputed on data/retail_analytics.db; this illustrates inspection, not a benchmark failure.",
+          "x": 59.3,
+          "y": 444.8,
+          "width": 597.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t86",
+          "start": 0,
+          "end": 116,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "demo",
+          "id": "t87",
+          "text": "\u00b2 Lines marked + are added by the benchmark\u2019s completed-revenue question.",
+          "x": 59.3,
+          "y": 455.6,
+          "width": 597.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t87",
+          "start": 0,
+          "end": 73,
+          "line_spacing": 135
         },
         {
           "op": "add-line",
@@ -16294,7 +16539,7 @@
           "op": "add-textbox",
           "slide": "boundary",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -16308,7 +16553,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -23871,12 +24116,12 @@
         {
           "op": "add-textbox",
           "slide": "boundary",
-          "id": "t674",
-          "text": "Note: \u00b9 Counted for this question on data/retail_analytics.db; it varies by question. Numeric columns send no values. \u00b2 Hint lines in green.",
+          "id": "t708",
+          "text": "Note:",
           "x": 36.3,
           "y": 431.8818181818182,
-          "width": 620.9,
-          "height": 25.200000000000003,
+          "width": 37.4,
+          "height": 25.3,
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#5A6370",
@@ -23884,18 +24129,60 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t674",
+          "element": "t708",
           "start": 0,
-          "end": 140,
+          "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t674",
+          "element": "t708",
           "start": 0,
           "end": 5,
           "bold": true,
           "color": "#1B2430"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "boundary",
+          "id": "t709",
+          "text": "\u00b9 Counted for this question on data/retail_analytics.db; it varies by question. Numeric columns send no values.",
+          "x": 59.3,
+          "y": 431.8818181818182,
+          "width": 597.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t709",
+          "start": 0,
+          "end": 111,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "boundary",
+          "id": "t710",
+          "text": "\u00b2 Hint lines in green.",
+          "x": 59.3,
+          "y": 442.6818181818182,
+          "width": 597.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t710",
+          "start": 0,
+          "end": 22,
+          "line_spacing": 135
         },
         {
           "op": "add-line",
@@ -24984,7 +25271,7 @@
           "op": "add-textbox",
           "slide": "architecture",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -24998,7 +25285,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -27142,7 +27429,7 @@
           "op": "add-textbox",
           "slide": "safety",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -27156,7 +27443,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -29251,7 +29538,7 @@
           "op": "add-textbox",
           "slide": "method",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -29265,7 +29552,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -30922,7 +31209,7 @@
           "op": "add-textbox",
           "slide": "benchmarks",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -30936,7 +31223,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -32888,7 +33175,7 @@
           "op": "add-textbox",
           "slide": "large",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -32902,7 +33189,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -34861,7 +35148,7 @@
           "op": "add-textbox",
           "slide": "trials",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -34875,7 +35162,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -35514,12 +35801,12 @@
         {
           "op": "add-textbox",
           "slide": "trials",
-          "id": "t60",
-          "text": "Note: \u00b9 Paired 95 % intervals; top 6 against every table + hints, the others against top 6 or the kept scorer. \u00b2 Not controlled: the commit differs.",
+          "id": "t90",
+          "text": "Note:",
           "x": 36.3,
-          "y": 458.0,
-          "width": 620.9,
-          "height": 25.200000000000003,
+          "y": 447.2,
+          "width": 37.4,
+          "height": 25.3,
           "font_size": 8,
           "font_family": "Google Sans",
           "color": "#5A6370",
@@ -35527,17 +35814,60 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t60",
+          "element": "t90",
           "start": 0,
-          "end": 148,
+          "end": 5,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t60",
+          "element": "t90",
           "start": 0,
           "end": 5,
-          "bold": true
+          "bold": true,
+          "color": "#1B2430"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "trials",
+          "id": "t91",
+          "text": "\u00b9 Paired 95 % intervals; top 6 against every table + hints, the others against top 6 or the kept scorer.",
+          "x": 59.3,
+          "y": 447.2,
+          "width": 597.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t91",
+          "start": 0,
+          "end": 104,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "trials",
+          "id": "t92",
+          "text": "\u00b2 Not controlled: the commit differs.",
+          "x": 59.3,
+          "y": 458.0,
+          "width": 597.9,
+          "height": 25.3,
+          "font_size": 8,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t92",
+          "start": 0,
+          "end": 37,
+          "line_spacing": 135
         },
         {
           "op": "add-line",
@@ -36562,7 +36892,7 @@
           "op": "add-textbox",
           "slide": "retrieval",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -36576,7 +36906,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -38225,7 +38555,7 @@
           "op": "add-textbox",
           "slide": "limits",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -38239,7 +38569,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -39547,7 +39877,7 @@
           "op": "add-textbox",
           "slide": "next",
           "id": "t20",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -39561,7 +39891,7 @@
           "op": "style-paragraph",
           "element": "t20",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -41153,7 +41483,7 @@
           "op": "add-textbox",
           "slide": "answer",
           "id": "t19",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -41167,7 +41497,7 @@
           "op": "style-paragraph",
           "element": "t19",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -42580,7 +42910,7 @@
           "op": "add-textbox",
           "slide": "appendix-rag",
           "id": "t10",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -42594,7 +42924,7 @@
           "op": "style-paragraph",
           "element": "t10",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -43762,6 +44092,13 @@
           "start": 0,
           "end": 104,
           "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 70,
+          "end": 79,
+          "href": "#slide-11"
         }
       ]
     },
@@ -43949,7 +44286,7 @@
           "op": "add-textbox",
           "slide": "appendix-architecture",
           "id": "t10",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -43963,7 +44300,7 @@
           "op": "style-paragraph",
           "element": "t10",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -44004,6 +44341,13 @@
           "y": 97.78399999999999,
           "width": 875.5,
           "height": 378.216
+        },
+        {
+          "op": "style-text",
+          "element": "t6",
+          "start": 48,
+          "end": 56,
+          "href": "#slide-11"
         }
       ]
     },
@@ -44257,7 +44601,7 @@
           "op": "add-textbox",
           "slide": "appendix-scoring",
           "id": "t10",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -44271,7 +44615,7 @@
           "op": "style-paragraph",
           "element": "t10",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -45125,6 +45469,13 @@
           "start": 14,
           "end": 27,
           "bold": true
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 80,
+          "end": 89,
+          "href": "#slide-13"
         }
       ]
     },
@@ -45365,7 +45716,7 @@
           "op": "add-textbox",
           "slide": "appendix-engines",
           "id": "t10",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -45379,7 +45730,7 @@
           "op": "style-paragraph",
           "element": "t10",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -46110,6 +46461,13 @@
           "start": 13,
           "end": 36,
           "bold": true
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 77,
+          "end": 85,
+          "href": "#slide-12"
         }
       ]
     },
@@ -46366,7 +46724,7 @@
           "op": "add-textbox",
           "slide": "appendix-stack",
           "id": "t10",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -46380,7 +46738,7 @@
           "op": "style-paragraph",
           "element": "t10",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -47279,6 +47637,13 @@
           "start": 29,
           "end": 52,
           "bold": true
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 80,
+          "end": 88,
+          "href": "#slide-11"
         }
       ]
     },
@@ -47534,7 +47899,7 @@
           "op": "add-textbox",
           "slide": "appendix-glossary",
           "id": "t10",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -47548,7 +47913,7 @@
           "op": "style-paragraph",
           "element": "t10",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -48480,6 +48845,27 @@
           "height": 0,
           "color": "#89949D",
           "line_weight": 0.75
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 64,
+          "end": 73,
+          "href": "#slide-13"
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 75,
+          "end": 77,
+          "href": "#slide-14"
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 79,
+          "end": 81,
+          "href": "#slide-15"
         }
       ]
     },
@@ -48716,7 +49102,7 @@
           "op": "add-textbox",
           "slide": "references",
           "id": "t10",
-          "text": "Text-to-SQL Agent",
+          "text": "Text-to-SQL Agent \u00b7 Manh Tuan (Mike) Nguyen",
           "x": 36.3,
           "y": 493.8,
           "width": 834.4,
@@ -48730,7 +49116,7 @@
           "op": "style-paragraph",
           "element": "t10",
           "start": 0,
-          "end": 17,
+          "end": 43,
           "line_spacing": 135
         },
         {
@@ -49413,6 +49799,20 @@
           "start": 0,
           "end": 58,
           "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 88,
+          "end": 96,
+          "href": "#slide-5"
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 98,
+          "end": 99,
+          "href": "#slide-6"
         }
       ]
     }

@@ -1,4 +1,5 @@
 {
+  "reference_style": "linked",
   "title": "Ask your data. Inspect the answer.",
   "identity": "uts",
   "author": "Manh Tuan (Mike) Nguyen",
@@ -749,7 +750,7 @@
         {
           "label": "BI dashboards",
           "x": 0.8,
-          "y": 0.9,
+          "y": 0.87,
           "art": "assets/icons/monitoring-ink.png"
         },
         {

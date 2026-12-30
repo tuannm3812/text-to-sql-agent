@@ -345,7 +345,7 @@ def aim_page(L, p, slide):
         if c.get('marker'):
             marks[c['marker']] = (tx + width_of(L, c['title'], 12, True) + 12, TOP + 17)
     mx, my = LEFT, TOP + 66
-    mw, mh = FIG_RIGHT - mx, END - 22 - my
+    mw, mh = FIG_RIGHT - mx, END - (34 if slide.get('note') else 22) - my
     hw, hh = mw / 2, mh / 2
     acc = L.t.data['accents']
     fills = [acc['ochre']['fill'], acc['blue']['fill'], acc['slate']['fill'], L.t.color('card')]
@@ -359,6 +359,8 @@ def aim_page(L, p, slide):
     p.line(mx, my, mx, my + mh, L.t.color('rule'), 1)
     p.line(mx, my + mh, mx + mw, my + mh, L.t.color('rule'), 1)
     put(L, p, slide['x_axis'], mx, my + mh + 6, mw, 8, 'body', True)
+    if slide.get('note'):
+        note(L, p, slide['note'], mx, my + mh + 18, mw)
     put(L, p, slide['y_axis'], mx, my - 14, mw, 8, 'body', True)
     for pt in slide['points']:
         cx, cy = mx + pt['x'] * mw, my + (1 - pt['y']) * mh

@@ -30,7 +30,7 @@ Message: Show the order of the talk.
 
 Exact face text:
 
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 2
 - Agenda
 - 1
@@ -94,7 +94,7 @@ Exact face text:
 - Executive summary
 - Inspectable SQL, with measured limits
 - What the agent does, how well it did, and what to keep in mind
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 3
 - A store manager asks: which product categories generate the most revenue? The analyst queue is three days. Here is what this agent offers her.
 - Read-only / checks
@@ -126,7 +126,9 @@ Exact face text:
 - Top 6 tables
 - 31
 - The prompt was 69 % smaller, but each answer took about two seconds / longer.
-- Note: ¹ This project’s result comparison, not leaderboard scoring; Spider (Yu et al., 2018) and BIRD (Li et al., 2023). ² 1,222 BIRD train questions on 4 databases of 21 to 65 / tables.
+- Note:
+- ¹ This project’s result comparison, not leaderboard scoring; Spider (Yu et al., 2018) and BIRD (Li et al., 2023).
+- ² 1,222 BIRD train questions on 4 databases of 21 to 65 tables.
 - TAKEAWAY
 - Inspectable and read-only, but a person / should still review each answer.
 - 1
@@ -164,7 +166,7 @@ Exact face text:
 - The store manager
 - A store manager has a question, and no quick way to answer it
 - An illustrative persona, built on the demo’s real question and data
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 4
 - Photo: Steffen Mokosch, Wikimedia Commons, CC BY-SA 4.0, cropped
 - She runs a store, knows the business well, and does not write SQL. The data she needs sits in an 11-table retail / database.
@@ -200,7 +202,7 @@ Exact face text:
 - A fluent answer can still be the wrong answer
 - Text-to-SQL turns a question into SQL over a schema, then returns rows; each step can go wrong
 - Her problem: she cannot write SQL, the word revenue is not a column, and a model with database access is a risk.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 5
 - Question
 - What the person asks
@@ -260,7 +262,7 @@ Exact face text:
 - Other tools get business meaning through setup
 - Two routes to meaning, compared on the same criteria; sources read 6 November 2026
 - Her options today: curated tools need weeks of setup before her first answer; this project needs only a connection.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 6
 - EFFORT
 - High
@@ -323,7 +325,10 @@ Exact face text:
 - SQL shown, run read-only
 - A person checks the meaning
 - No governed metrics
-- Note: ¹ Setup and upkeep are our reading of each tool’s documentation, read 6 November 2026, not a ranking. ² AskData, the top BIRD test entry; humans score 92.96 %. ³ Archived on 29 March 2026.
+- Note:
+- ¹ Setup and upkeep are our reading of each tool’s documentation, read 6 November 2026, not a ranking.
+- ² AskData, the top BIRD test entry; humans score 92.96 %.
+- ³ Archived on 29 March 2026.
 - TAKEAWAY
 - Other tools pay for meaning in setup and upkeep. This project pays in review: a person checks what each answer means.
 
@@ -346,7 +351,7 @@ Exact face text:
 - Our aim: useful without setup, and checkable by default
 - A narrower tool: no curated semantic model, with the checking in the user’s hands
 - What she needs: an answer now, the SQL behind it, and a guarantee that nothing in her data changes.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 7
 - Useful without setup
 - Connect a database and ask a question.
@@ -359,6 +364,7 @@ Exact face text:
 - Effort spent, but meaning still left to the reader.
 - SETUP WITHOUT MEANING: TO AVOID
 - Setup before the first useful answer¹ →
+- Note: ¹ Product positions follow the Setup column on the previous slide; other placements are our judgement.
 - ↑ Business meaning built in
 - BI dashboards
 - Databricks Genie Agents
@@ -401,7 +407,7 @@ Exact face text:
 - Who it serves: people who know the question but not the schema
 - Where a first, inspectable answer helps, and where a governed tool fits better
 - The store manager is one of them: others share her need, and some are better served elsewhere.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 8
 - Managers and analysts new to a / database
 - WHY IT HELPS
@@ -447,7 +453,7 @@ Exact face text:
 - The SQL shows which revenue the answer counted
 - One revenue question on the retail demo, answered by the local 9B model
 - Her question, answered: Electronics leads with 173,366, and the SQL shows which orders that counts.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 9
 - Her question
 - Try it live
@@ -469,7 +475,9 @@ Exact face text:
 - 179 completed, after discounts
 - 136,984
 - 21 % lower
-- Note: ¹ Electronics revenue, recomputed on data/retail_analytics.db; this illustrates inspection, not a benchmark failure. ² Lines marked + are added by the benchmark’s / completed-revenue question.
+- Note:
+- ¹ Electronics revenue, recomputed on data/retail_analytics.db; this illustrates inspection, not a benchmark failure.
+- ² Lines marked + are added by the benchmark’s completed-revenue question.
 - TAKEAWAY
 - Neither figure is wrong. The question did / not say which revenue, so a person / decides.
 - 173,366
@@ -506,7 +514,7 @@ Exact face text:
 - The model sees the schema and a few stored values, never result rows
 - What the prompt held for the demo question on the retail database
 - What the model saw of her shop: the schema and 79 stored values, never a result row.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 10
 - 79 of the 608 stored text values reach the prompt¹
 - Each square is one distinct stored text value across the database’s 30 text columns: 79 sent as lists, never linked to a row; 529 not sent.
@@ -533,7 +541,9 @@ Exact face text:
 - The prompt stays on your machine.
 - Hosted model
 - Question, schema and hints go to the provider.
-- Note: ¹ Counted for this question on data/retail_analytics.db; it varies by question. Numeric columns send no values. ² Hint lines in green.
+- Note:
+- ¹ Counted for this question on data/retail_analytics.db; it varies by question. Numeric columns send no values.
+- ² Hint lines in green.
 - TAKEAWAY
 - Before using real data, check what the / prompt contains and where it goes.
 - 1
@@ -572,7 +582,7 @@ Exact face text:
 - The model proposes SQL; the application controls execution
 - One question’s path through the app, in four stages; the full eight-step flow is in the appendix
 - Her question’s path: prepared in code, one model call, two gates in code, then back to her to inspect.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 11
 - App step, no model
 - The model: behaviour
@@ -632,7 +642,7 @@ Exact face text:
 - Safety does not rest on the model
 - Three lines of defence stop different threats, and each is tested on its own
 - Her data stays safe: a write is stopped three times over, but a wrong meaning still reaches her, so she checks.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 12
 - Stops it
 - Does not stop it
@@ -702,7 +712,7 @@ Exact face text:
 - Read the interval, not the point
 - 3,817 questions in five suites, 37 recorded runs, each change paired against a named baseline
 - How we know how often she would be right: thousands of benchmark questions, each change measured against a baseline.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 13
 - Questions per suite
 - Spider dev
@@ -757,7 +767,7 @@ Exact face text:
 - The local model scored 64.6 % on Spider and 35.2 % on BIRD
 - Share of answers that matched the reference; one local 9B model, runs of 10 October 2026
 - On questions like hers: about 2 in 3 matched on the easier test, about 1 in 3 on the harder one.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 14
 - Overall, with 95 % interval
 - Spider dev
@@ -821,7 +831,7 @@ Exact face text:
 - On large databases, sending fewer tables scored 3.6 points higher
 - 1,222 BIRD train questions on 4 databases of 21 to 65 tables; runs of 19 October 2026
 - If her company’s database has 60 tables: choosing the tables first gave more right answers from less context.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 15
 - Answers matched, by schema sent
 - Every table + hints
@@ -885,7 +895,7 @@ Exact face text:
 - Later trials found trade-offs, not a further accuracy gain
 - 1,222 large-schema questions; each trial paired against its own baseline
 - What did not help her further: five later ideas changed speed or recall, not how often she gets the right answer.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 16
 - Change in answers matched, accuracy points¹
 - Top 6 + neighbours, default
@@ -900,7 +910,9 @@ Exact face text:
 - +0.2  [−1.6, +2.0]
 - −2.4  [−4.6, −0.2]
 - −2.1  [−4.3, 0.0]
-- Note: ¹ Paired 95 % intervals; top 6 against every table + hints, the others against top 6 or the kept scorer. ² Not controlled: the commit differs.
+- Note:
+- ¹ Paired 95 % intervals; top 6 against every table + hints, the others against top 6 or the kept scorer.
+- ² Not controlled: the commit differs.
 - TAKEAWAY
 - Table selection is the one clear gain. Five / later trials traded speed or recall, not / accuracy.
 - 1 of 6
@@ -937,7 +949,7 @@ Exact face text:
 - Better table coverage did not measurably improve accuracy
 - Correct answers gained and lost by each fix against selected tables, on 1,222 questions
 - If a table she needs is missed, her answer is likely wrong; the fixes tried so far trade one group for another.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 17
 - 128 questions: a needed table was missed
 - 8 answered correctly by top 6
@@ -995,7 +1007,7 @@ Exact face text:
 - What the store manager should know before she trusts it
 - Measured limits, and what nobody has tested yet; each points to the test that would close it
 - Her experience: a first answer in seconds with the SQL, but she still has to judge what it means.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 18
 - Limitation
 - What it means for her
@@ -1046,7 +1058,7 @@ Exact face text:
 - Four tests would close the main gaps in the evidence
 - A roadmap: each test needs a measured outcome before any default changes
 - Before her company relies on it: these four tests decide how far to trust her answers.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 19
 - TEST 1
 - Business definitions
@@ -1105,7 +1117,7 @@ Exact face text:
 - Her answer
 - The store manager got her answer, and the SQL behind it
 - Back to her question: what she got, what stayed safe, and what she still decided
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 20
 - An answer in seconds
 - 173,366
@@ -1164,7 +1176,7 @@ Exact face text:
 - Schema RAG
 - How the top 6 tables are chosen
 - Relevance score by table for the store manager’s question. Detail for slides 11 and 15.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 22
 - Top 6, sent
 - Foreign-key neighbour, added
@@ -1218,7 +1230,7 @@ Exact face text:
 - Full flow
 - One question’s path through the app, detail for slide 11
 - 
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 23
 
 ## 24. Matched means the same rows as the reference
@@ -1235,7 +1247,7 @@ Exact face text:
 - How answers are scored
 - Matched means the same rows as the reference
 - The project’s own result comparison, used for every accuracy figure. Detail for slides 13 and 14.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 24
 - How two result sets are compared
 - Part
@@ -1281,7 +1293,7 @@ Exact face text:
 - Read-only per engine
 - Each engine enforces read-only in its own way
 - The engine layer of the safety slide; each mechanism is required. Detail for slide 12.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 25
 - In short¹
 - Writes refused by
@@ -1320,7 +1332,7 @@ Exact face text:
 - Technology
 - The technology behind each step
 - Open-source tools, plus a hosted model only when the user picks one. Detail for slide 11.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 26
 - APP
 - Streamlit
@@ -1363,7 +1375,7 @@ Exact face text:
 - Glossary
 - Terms used in this deck
 - Plain meanings for the words on the evidence slides. Detail for slides 13, 14, 15 and 16.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 27
 - Term
 - Meaning
@@ -1410,7 +1422,7 @@ Exact face text:
 - Sources
 - Sources behind the claims
 - Every number traces to the repository or to a source read on the date given. Detail for slides 5, 6 and 14.
-- Text-to-SQL Agent
+- Text-to-SQL Agent · Manh Tuan (Mike) Nguyen
 - 28
 - This project
 - README: evaluation results
