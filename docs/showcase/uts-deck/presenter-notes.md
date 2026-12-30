@@ -253,11 +253,14 @@ References:
 - sources.md
 - claims-register.md
 
-## 21. Ask your data. Inspect the answer.
+## 21. Ask your data.
+Inspect the answer.
 
-Close.
+Close the main deck with the result, its limit and the next step.
 
-Ask your data, then inspect the answer. The demo and the repository are linked here. Thank you.
+Ask your data, then inspect the answer.
+On Spider, 64.6 % of answers matched; on BIRD, the harder test, 35.2 %. No layer checks meaning, so a person is the last check.
+Next we test whether business definitions help. The demo is linked here. Thank you.
 
 References:
 - sources.md

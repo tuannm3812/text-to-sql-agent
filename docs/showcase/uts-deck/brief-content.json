@@ -2363,39 +2363,40 @@
     },
     {
       "id": "close",
-      "layout": "close_page",
-      "section": "",
       "accent": "blue",
-      "header_style": "appendix",
-      "kicker": "Thank you",
-      "title": "Ask your data. Inspect the answer.",
-      "subtitle": "Questions and feedback are welcome.",
-      "links": [
-        [
-          "Live demo",
-          "aipa-text-to-sql-agent.streamlit.app",
-          "https://aipa-text-to-sql-agent.streamlit.app",
-          "query_stats"
-        ],
-        [
-          "Code and runs",
-          "github.com/tuannm3812/text-to-sql-agent",
-          "https://github.com/tuannm3812/text-to-sql-agent",
-          "code"
-        ]
-      ],
-      "qr": {
-        "path": "assets/figures/qr-live-demo.svg",
-        "alt": "QR code for the live demo at aipa-text-to-sql-agent.streamlit.app"
-      },
       "image": {
-        "path": "assets/figures/close-answer.png",
+        "path": "assets/figures/closing-slide.png",
         "alt": "Illustration: an answer card with a green tick, a small bar chart and a line of SQL. Decorative, no real data."
       },
+      "layout": "closing_summary",
+      "title": "Ask your data.\nInspect the answer.",
+      "result": {
+        "text": "64.6 % of answers matched on Spider",
+        "detail": "1,034 questions, one local 9B model, our own scorer, 10 October 2026"
+      },
+      "evidence": {
+        "text": "35.2 % on BIRD, the harder test",
+        "detail": "With evidence hints; no layer checks meaning, so a person is the last check"
+      },
+      "next": {
+        "text": "Test business definitions first",
+        "detail": "Decides whether the agent should carry a definitions layer"
+      },
+      "links": [
+        {
+          "slide": "benchmarks"
+        },
+        {
+          "label": "Try the live demo",
+          "url": "https://aipa-text-to-sql-agent.streamlit.app"
+        }
+      ],
       "notes": {
-        "purpose": "Close.",
+        "purpose": "Close the main deck with the result, its limit and the next step.",
         "script": [
-          "Ask your data, then inspect the answer. The demo and the repository are linked here. Thank you."
+          "Ask your data, then inspect the answer.",
+          "On Spider, 64.6 % of answers matched; on BIRD, the harder test, 35.2 %. No layer checks meaning, so a person is the last check.",
+          "Next we test whether business definitions help. The demo is linked here. Thank you."
         ],
         "references": [
           "sources.md",

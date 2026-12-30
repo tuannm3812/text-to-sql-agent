@@ -1141,26 +1141,33 @@ Exact face text:
 - TAKEAWAY
 - A first, checkable answer today; the next tests decide how far to trust it.
 
-## 21. Ask your data. Inspect the answer.
+## 21. Ask your data.
+Inspect the answer.
 
-Layout: close_page
+Layout: closing_summary
 
 Reader question: 
 
-Message: Close.
+Message: Close the main deck with the result, its limit and the next step.
 
 Exact face text:
 
-- THANK YOU
-- Ask your data. Inspect the answer.
-- Questions and feedback are welcome.
-- Live demo
-- aipa-text-to-sql-agent.streamlit.app
-- Code and runs
-- github.com/tuannm3812/text-to-sql-agent
+- Thank you
+- Questions welcome
+- Ask your data. / Inspect the answer.
+- Result
+- 64.6 % of answers matched on Spider
+- 1,034 questions, one local 9B model, our own scorer, 10 October 2026
+- Evidence
+- 35.2 % on BIRD, the harder test
+- With evidence hints; no layer checks meaning, so a person is the last check
+- Next
+- Test business definitions first
+- Decides whether the agent should carry a definitions layer
+- Benchmarks, page 14
+- Try the live demo
 - Manh Tuan (Mike) Nguyen
-- TD School, University of Technology Sydney  ·  November 2026
-- Scan to try it
+- TD School, University of Technology Sydney
 
 ## 22. How the top 6 tables are chosen
 

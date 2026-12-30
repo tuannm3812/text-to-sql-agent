@@ -42219,39 +42219,40 @@
     },
     {
       "id": "close",
-      "layout": "close_page",
-      "section": "",
       "accent": "blue",
-      "header_style": "appendix",
-      "kicker": "Thank you",
-      "title": "Ask your data. Inspect the answer.",
-      "subtitle": "Questions and feedback are welcome.",
-      "links": [
-        [
-          "Live demo",
-          "aipa-text-to-sql-agent.streamlit.app",
-          "https://aipa-text-to-sql-agent.streamlit.app",
-          "query_stats"
-        ],
-        [
-          "Code and runs",
-          "github.com/tuannm3812/text-to-sql-agent",
-          "https://github.com/tuannm3812/text-to-sql-agent",
-          "code"
-        ]
-      ],
-      "qr": {
-        "path": "assets/figures/qr-live-demo.svg",
-        "alt": "QR code for the live demo at aipa-text-to-sql-agent.streamlit.app"
-      },
       "image": {
-        "path": "assets/figures/close-answer.png",
+        "path": "assets/figures/closing-slide.png",
         "alt": "Illustration: an answer card with a green tick, a small bar chart and a line of SQL. Decorative, no real data."
       },
+      "layout": "closing_summary",
+      "title": "Ask your data.\nInspect the answer.",
+      "result": {
+        "text": "64.6 % of answers matched on Spider",
+        "detail": "1,034 questions, one local 9B model, our own scorer, 10 October 2026"
+      },
+      "evidence": {
+        "text": "35.2 % on BIRD, the harder test",
+        "detail": "With evidence hints; no layer checks meaning, so a person is the last check"
+      },
+      "next": {
+        "text": "Test business definitions first",
+        "detail": "Decides whether the agent should carry a definitions layer"
+      },
+      "links": [
+        {
+          "slide": "benchmarks"
+        },
+        {
+          "label": "Try the live demo",
+          "url": "https://aipa-text-to-sql-agent.streamlit.app"
+        }
+      ],
       "notes": {
-        "purpose": "Close.",
+        "purpose": "Close the main deck with the result, its limit and the next step.",
         "script": [
-          "Ask your data, then inspect the answer. The demo and the repository are linked here. Thank you."
+          "Ask your data, then inspect the answer.",
+          "On Spider, 64.6 % of answers matched; on BIRD, the harder test, 35.2 %. No layer checks meaning, so a person is the last check.",
+          "Next we test whether business definitions help. The demo is linked here. Thank you."
         ],
         "references": [
           "sources.md",
@@ -42264,133 +42265,337 @@
       "ops": [
         {
           "op": "add-image",
-          "id": "im10",
+          "id": "im1",
+          "path": "assets/figures/closing-slide.png",
+          "alt": "Illustration: an answer card with a green tick, a small bar chart and a line of SQL. Decorative, no real data.",
+          "x": 560,
+          "y": 0,
+          "width": 400,
+          "height": 540
+        },
+        {
+          "op": "add-image",
+          "id": "im2",
           "path": "assets/brand/uts-logo.svg",
           "alt": "University of Technology Sydney",
           "x": 43.5,
-          "y": 39,
-          "width": 64,
-          "height": 64
+          "y": 28,
+          "width": 48,
+          "height": 48
         },
         {
           "op": "add-shape",
           "slide": "close",
-          "id": "r11",
+          "id": "r3",
           "shape_type": "RECTANGLE",
           "x": 0,
-          "y": 150,
-          "width": 505,
-          "height": 160,
+          "y": 92,
+          "width": 560,
+          "height": 120,
           "background_color": "#EAF0F6"
         },
         {
           "op": "add-shape",
           "slide": "close",
-          "id": "r12",
+          "id": "r4",
           "shape_type": "RECTANGLE",
           "x": 0,
-          "y": 150,
+          "y": 92,
           "width": 8,
-          "height": 160,
+          "height": 120,
           "background_color": "#32658A"
         },
         {
           "op": "add-textbox",
           "slide": "close",
-          "id": "t13",
-          "text": "THANK YOU",
+          "id": "t5",
+          "text": "Thank you",
           "x": 36.3,
-          "y": 160.8,
-          "width": 434.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "y": 94.8,
+          "width": 104.4,
+          "height": 33.3,
+          "font_size": 14,
           "font_family": "Google Sans",
           "color": "#32658A",
           "bold": true
         },
         {
           "op": "style-paragraph",
-          "element": "t13",
+          "element": "t5",
           "start": 0,
           "end": 9,
           "line_spacing": 135
         },
         {
           "op": "style-text",
-          "element": "t13",
+          "element": "t5",
           "start": 0,
           "end": 9,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t6",
+          "text": "Questions welcome",
+          "x": 115.01666666666667,
+          "y": 98.3,
+          "width": 425.6833333333333,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t6",
+          "start": 0,
+          "end": 17,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t7",
+          "text": "Ask your data.\nInspect the answer.",
+          "x": 36.3,
+          "y": 119.8,
+          "width": 504.4,
+          "height": 85.4,
+          "font_size": 26,
+          "font_family": "Google Sans",
+          "color": "#1B2430",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t7",
+          "start": 0,
+          "end": 34,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t7",
+          "start": 0,
+          "end": 34,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t8",
+          "text": "Result",
+          "x": 36.3,
+          "y": 218.4,
+          "width": 84.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#32658A",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t8",
+          "start": 0,
+          "end": 6,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t8",
+          "start": 0,
+          "end": 6,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t9",
+          "text": "64.6 % of answers matched on Spider",
+          "x": 112.3,
+          "y": 216.8,
+          "width": 428.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#1B2430",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t9",
+          "start": 0,
+          "end": 35,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t9",
+          "start": 0,
+          "end": 35,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t10",
+          "text": "1,034 questions, one local 9B model, our own scorer, 10 October 2026",
+          "x": 112.3,
+          "y": 235.3,
+          "width": 428.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#5A6370",
+          "bold": false
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t10",
+          "start": 0,
+          "end": 68,
+          "line_spacing": 135
+        },
+        {
+          "op": "add-line",
+          "slide": "close",
+          "id": "l11",
+          "x": 43.5,
+          "y": 266,
+          "width": 490.0,
+          "height": 0,
+          "color": "#D8DEE3",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t12",
+          "text": "Evidence",
+          "x": 36.3,
+          "y": 270.40000000000003,
+          "width": 84.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#32658A",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t12",
+          "start": 0,
+          "end": 8,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t12",
+          "start": 0,
+          "end": 8,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t13",
+          "text": "35.2 % on BIRD, the harder test",
+          "x": 112.3,
+          "y": 268.8,
+          "width": 428.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#1B2430",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t13",
+          "start": 0,
+          "end": 31,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t13",
+          "start": 0,
+          "end": 31,
           "bold": true
         },
         {
           "op": "add-textbox",
           "slide": "close",
           "id": "t14",
-          "text": "Ask your data. Inspect the answer.",
-          "x": 36.3,
-          "y": 178.8,
-          "width": 454.4,
-          "height": 46.800000000000004,
-          "font_size": 24,
-          "font_family": "Google Sans",
-          "color": "#1B2430",
-          "bold": true
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t14",
-          "start": 0,
-          "end": 34,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t14",
-          "start": 0,
-          "end": 34,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "close",
-          "id": "t15",
-          "text": "Questions and feedback are welcome.",
-          "x": 36.3,
-          "y": 219.20000000000002,
-          "width": 454.4,
-          "height": 30.6,
-          "font_size": 12,
+          "text": "With evidence hints; no layer checks meaning, so a person is the last check",
+          "x": 112.3,
+          "y": 287.3,
+          "width": 428.4,
+          "height": 27.9,
+          "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
           "bold": false
         },
         {
           "op": "style-paragraph",
-          "element": "t15",
+          "element": "t14",
           "start": 0,
-          "end": 35,
+          "end": 75,
           "line_spacing": 135
         },
         {
-          "op": "add-image",
-          "id": "im16",
-          "path": "assets/icons/query_stats-ink.png",
-          "alt": "Live demo",
+          "op": "add-line",
+          "slide": "close",
+          "id": "l15",
           "x": 43.5,
-          "y": 335,
-          "width": 14,
-          "height": 14
+          "y": 318,
+          "width": 490.0,
+          "height": 0,
+          "color": "#D8DEE3",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t16",
+          "text": "Next",
+          "x": 36.3,
+          "y": 322.40000000000003,
+          "width": 84.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#32658A",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t16",
+          "start": 0,
+          "end": 4,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t16",
+          "start": 0,
+          "end": 4,
+          "bold": true
         },
         {
           "op": "add-textbox",
           "slide": "close",
           "id": "t17",
-          "text": "Live demo",
-          "x": 58.3,
-          "y": 326.8,
-          "width": 104.4,
-          "height": 27.9,
-          "font_size": 10,
+          "text": "Test business definitions first",
+          "x": 112.3,
+          "y": 320.8,
+          "width": 428.4,
+          "height": 30.6,
+          "font_size": 12,
           "font_family": "Google Sans",
           "color": "#1B2430",
           "bold": true
@@ -42399,134 +42604,24 @@
           "op": "style-paragraph",
           "element": "t17",
           "start": 0,
-          "end": 9,
+          "end": 31,
           "line_spacing": 135
         },
         {
           "op": "style-text",
           "element": "t17",
           "start": 0,
-          "end": 9,
+          "end": 31,
           "bold": true
         },
         {
           "op": "add-textbox",
           "slide": "close",
           "id": "t18",
-          "text": "aipa-text-to-sql-agent.streamlit.app",
-          "x": 148.3,
-          "y": 326.8,
-          "width": 354.4,
-          "height": 28.4,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#5A6370",
-          "bold": false,
-          "href": "https://aipa-text-to-sql-agent.streamlit.app"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t18",
-          "start": 0,
-          "end": 36,
-          "line_spacing": 135
-        },
-        {
-          "op": "add-image",
-          "id": "im19",
-          "path": "assets/icons/code-ink.png",
-          "alt": "Code and runs",
-          "x": 43.5,
-          "y": 357,
-          "width": 14,
-          "height": 14
-        },
-        {
-          "op": "add-textbox",
-          "slide": "close",
-          "id": "t20",
-          "text": "Code and runs",
-          "x": 58.3,
-          "y": 348.8,
-          "width": 104.4,
-          "height": 27.9,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#1B2430",
-          "bold": true
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t20",
-          "start": 0,
-          "end": 13,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t20",
-          "start": 0,
-          "end": 13,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "close",
-          "id": "t21",
-          "text": "github.com/tuannm3812/text-to-sql-agent",
-          "x": 148.3,
-          "y": 348.8,
-          "width": 354.4,
-          "height": 28.4,
-          "font_size": 10,
-          "font_family": "Google Sans",
-          "color": "#5A6370",
-          "bold": false,
-          "href": "https://github.com/tuannm3812/text-to-sql-agent"
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t21",
-          "start": 0,
-          "end": 39,
-          "line_spacing": 135
-        },
-        {
-          "op": "add-textbox",
-          "slide": "close",
-          "id": "t22",
-          "text": "Manh Tuan (Mike) Nguyen",
-          "x": 36.3,
-          "y": 402.8,
-          "width": 344.4,
-          "height": 30.6,
-          "font_size": 12,
-          "font_family": "Google Sans",
-          "color": "#1B2430",
-          "bold": true
-        },
-        {
-          "op": "style-paragraph",
-          "element": "t22",
-          "start": 0,
-          "end": 23,
-          "line_spacing": 135
-        },
-        {
-          "op": "style-text",
-          "element": "t22",
-          "start": 0,
-          "end": 23,
-          "bold": true
-        },
-        {
-          "op": "add-textbox",
-          "slide": "close",
-          "id": "t23",
-          "text": "TD School, University of Technology Sydney  \u00b7  November 2026",
-          "x": 36.3,
-          "y": 420.8,
-          "width": 344.4,
+          "text": "Decides whether the agent should carry a definitions layer",
+          "x": 112.3,
+          "y": 339.3,
+          "width": 428.4,
           "height": 27.9,
           "font_size": 10,
           "font_family": "Google Sans",
@@ -42535,52 +42630,150 @@
         },
         {
           "op": "style-paragraph",
-          "element": "t23",
+          "element": "t18",
           "start": 0,
-          "end": 60,
+          "end": 58,
           "line_spacing": 135
         },
         {
-          "op": "add-image",
-          "id": "im24",
-          "path": "assets/figures/qr-live-demo.svg",
-          "alt": "QR code for the live demo at aipa-text-to-sql-agent.streamlit.app",
-          "x": 405,
-          "y": 392,
-          "width": 64,
-          "height": 64
+          "op": "add-line",
+          "slide": "close",
+          "id": "l19",
+          "x": 43.5,
+          "y": 370,
+          "width": 490.0,
+          "height": 0,
+          "color": "#D8DEE3",
+          "line_weight": 0.75
+        },
+        {
+          "op": "add-shape",
+          "slide": "close",
+          "id": "r20",
+          "shape_type": "RECTANGLE",
+          "x": 43.5,
+          "y": 384,
+          "width": 239.0,
+          "height": 30,
+          "background_color": "#F4F5F6"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t21",
+          "text": "Benchmarks, page 14",
+          "x": 48.3,
+          "y": 385.0,
+          "width": 229.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#32658A",
+          "bold": true,
+          "href": "#slide-14"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t21",
+          "start": 0,
+          "end": 19,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t21",
+          "start": 0,
+          "end": 19,
+          "bold": true
+        },
+        {
+          "op": "add-shape",
+          "slide": "close",
+          "id": "r22",
+          "shape_type": "RECTANGLE",
+          "x": 294.5,
+          "y": 384,
+          "width": 239.0,
+          "height": 30,
+          "background_color": "#F4F5F6"
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t23",
+          "text": "Try the live demo",
+          "x": 299.3,
+          "y": 385.0,
+          "width": 229.4,
+          "height": 27.9,
+          "font_size": 10,
+          "font_family": "Google Sans",
+          "color": "#32658A",
+          "bold": true,
+          "href": "https://aipa-text-to-sql-agent.streamlit.app"
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t23",
+          "start": 0,
+          "end": 17,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t23",
+          "start": 0,
+          "end": 17,
+          "bold": true
+        },
+        {
+          "op": "add-textbox",
+          "slide": "close",
+          "id": "t24",
+          "text": "Manh Tuan (Mike) Nguyen",
+          "x": 36.3,
+          "y": 424.8,
+          "width": 504.4,
+          "height": 30.6,
+          "font_size": 12,
+          "font_family": "Google Sans",
+          "color": "#1B2430",
+          "bold": true
+        },
+        {
+          "op": "style-paragraph",
+          "element": "t24",
+          "start": 0,
+          "end": 23,
+          "line_spacing": 135
+        },
+        {
+          "op": "style-text",
+          "element": "t24",
+          "start": 0,
+          "end": 23,
+          "bold": true
         },
         {
           "op": "add-textbox",
           "slide": "close",
           "id": "t25",
-          "text": "Scan to try it",
-          "x": 397.8,
-          "y": 452.8,
-          "width": 78.4,
-          "height": 25.200000000000003,
-          "font_size": 8,
+          "text": "TD School, University of Technology Sydney",
+          "x": 36.3,
+          "y": 444.0,
+          "width": 504.4,
+          "height": 27.9,
+          "font_size": 10,
           "font_family": "Google Sans",
           "color": "#5A6370",
-          "bold": false,
-          "alignment": "center"
+          "bold": false
         },
         {
           "op": "style-paragraph",
           "element": "t25",
           "start": 0,
-          "end": 14,
+          "end": 42,
           "line_spacing": 135
-        },
-        {
-          "op": "add-image",
-          "id": "im26",
-          "path": "assets/figures/close-answer.png",
-          "alt": "Illustration: an answer card with a green tick, a small bar chart and a line of SQL. Decorative, no real data.",
-          "x": 505,
-          "y": 0,
-          "width": 455,
-          "height": 540
         }
       ]
     },
